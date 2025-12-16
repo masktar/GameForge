@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>GameForge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,400;0,600;0,700;1,400;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="nav-left">
+        <img
+          src="Asset/Icon/Logo.png"
+          alt="Logo"
+          style="height: 22px; width: 17px"
+        />
+        <span class="site-name">GameForge</span>
+      </a>
+      <div class="nav-center">
+        <div class="indicators">
+          <a href="index.html" class="active">Home</a>
+          <a href="browse.html">Browse</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="">Library</a>
+        </div>
+        <div class="search-box">
+          <img src="Asset/Icon/Search.png" alt="Search" class="search-icon" />
+          <input type="text" placeholder="Search for games..." />
+        </div>
+      </div>
+      <div class="nav-right">
+        <a href="cart.html"
+          ><img
+            src="Asset/Icon/Shopping Cart.png"
+            alt="Cart"
+            style="height: 17px"
+        /></a>
+
+        <a href="profile.html">
+          <img
+            src="Asset/Icon/Profile Picture.png"
+            alt="Profile"
+            style="height: 29px; border-radius: 50%; margin-top: -8px"
+          />
+        </a>
+      </div>
+    </header>
+
+    <section class="banner">
+      <div class="banner-tags">
+        <span class="tag-sale"><b>ON SALE</b></span>
+        <span class="tag-featured"><b>Featured</b></span>
+        <span class="tag">Pixel</span>
+        <span class="tag">Adventure</span>
+      </div>
+      <h1
+        style="
+          margin-top: 17px;
+          color: white;
+          max-width: 466px;
+          font-size: 37px;
+          margin-bottom: 23px;
+          font-weight: 600;
+        "
+      >
+        Pixel Legends: Dawn of the Heroes
+      </h1>
+      <p
+        style="
+          color: white;
+          max-width: 404px;
+          font-size: 15px;
+          margin-top: 10px;
+          margin-bottom: 9px;
+        "
+      >
+        Embark on an epic pixel art adventure in a world where ancient magic
+        meets modern technology. Discover hidden secrets, battle fearsome
+        creatures, and uncover the truth behind the Dawn of the Heroes. With
+        over 40 hours of gameplay, branching storylines, and stunning
+        hand-crafted pixel art.
+      </p>
+      <div class="banner-info">
+        <span class="rating">
+          <img src="Asset/Icon/Star.png" alt="Star" />
+          4.8
+          <i style="font-size: 10px; margin-left: 2px; margin-top: 2px"
+            >(2,847 Reviews)</i
+          >
+        </span>
+        <button class="learn-more">Learn More</button>
+        <div class="banner-sale">
+          <span class="discount">-50%</span>
+          <div class="old-new-price">
+            <div class="old-price"><s>$24.99</s></div>
+            <div class="new-price">$12.50</div>
+          </div>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="styled-section">
+      <div class="featured-bar">
+        <span>
+          <img src="Asset/Icon/Special Offers.png" alt="Special Offers" />
+          <span style="font-size: 20px"><b>Special Offers</b></span>
+        </span>
+        <button class="view-all">View All &gt;</button>
+      </div>
+    </section>
+    <section class="game-list">
+      <div class="game-card">
+        <span class="discount-badge"><b>-50%</b></span>
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-sale"><b>ON SALE</b></span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price-sale"
+                ><s style="font-size: 9px; margin-right: 2px">$49.99</s
+                ><b>$24.99</b></span
+              >
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <span class="discount-badge"><b>-50%</b></span>
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-sale"><b>ON SALE</b></span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price-sale"
+                ><s style="font-size: 9px; margin-right: 2px">$49.99</s
+                ><b>$24.99</b></span
+              >
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <span class="discount-badge"><b>-50%</b></span>
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-sale"><b>ON SALE</b></span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price-sale"
+                ><s style="font-size: 9px; margin-right: 2px">$49.99</s
+                ><b>$24.99</b></span
+              >
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <span class="discount-badge"><b>-50%</b></span>
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-sale"><b>ON SALE</b></span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price-sale"
+                ><s style="font-size: 9px; margin-right: 2px">$49.99</s
+                ><b>$24.99</b></span
+              >
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="styled-section">
+      <div class="featured-bar">
+        <span>
+          <img
+            style="width: 16px; height: 16px"
+            src="Asset/Icon/Star2.png"
+            alt="Star"
+          />
+          <span style="margin-left: 5px; font-size: 20px"
+            ><b>Feature Games</b></span
+          >
+        </span>
+        <button class="view-all">View All &gt;</button>
+      </div>
+    </section>
+
+    <section class="game-list">
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="styled-section">
+      <div class="featured-bar">
+        <span>
+          <img
+            style="width: 16px; height: 16px"
+            src="Asset/Icon/entypo_new.png"
+            alt="New Realeases"
+          />
+          <span style="font-size: 20px"><b>New Releases</b></span>
+        </span>
+        <button class="view-all">View All &gt;</button>
+      </div>
+    </section>
+
+    <section class="game-list">
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <div class="container">
+          <span class="Overlay">View Details</span>
+          <img src="Asset/Image/Elden Rim.png" alt="Elden Rim" />
+        </div>
+        <div class="game-info">
+          <h3>Elden Rim</h3>
+          <span class="studio">FromHardware</span>
+          <div class="game-tags">
+            <span class="tag-featured">Featured</span>
+            <span class="tags">Souls-like</span>
+            <span class="tags">Difficult</span>
+          </div>
+          <div class="game-rating-price">
+            <span class="rating-gameList">
+              <img src="Asset/Icon/Star.png" alt="Star" />
+              <b>4.9 </b>
+              <span style="font-size: 12px">(5,637 Reviews)</span>
+            </span>
+
+            <span style="display: flex; gap: 5px; align-items: center">
+              <a href="cart.html"
+                ><img
+                  src="Asset/Icon/Add to Cart.png"
+                  alt="add-cart"
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+
+              <a href=""
+                ><img
+                  src="Asset/Icon/Heart.png"
+                  alt=""
+                  style="width: 20px; height: 20px; margin-right: 3px"
+              /></a>
+              <span class="price">$24.99</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+  <footer>
+    <div class="footer-web">
+      <img
+        src="Asset/Icon/Logo.png"
+        alt="Logo"
+        style="height: 22px; width: 17px"
+      />
+      <span class="site-name">GameForge</span>
+    </div>
+  </footer>
+</html>
